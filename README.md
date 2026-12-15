@@ -1,12 +1,43 @@
-# AI Subscription vs Pay-As-You-Go API Cost Calculator (2026)
+# 2026 国内 ChatGPT Plus / Gemini Pro (Google AI Pro) / Claude 订阅价格对比与 Python 成本计算器
 
-A lightweight, zero-dependency Python CLI utility and 2026 official pricing benchmark for developers deciding between flat monthly AI subscriptions (**ChatGPT Plus / Pro**, **Google AI Pro / Gemini**, **Claude Pro / Max**, **Grok**) and pay-as-you-go official API billing.
+A lightweight, zero-dependency Python CLI utility and **2026 AI subscription transparent pricing & troubleshooting benchmark** for developers comparing flat monthly plans (**Google AI Pro / Gemini Pro**, **ChatGPT Plus / Pro**, **Claude Pro / Max**) against pay-as-you-go official API billing.
 
-- 🌐 **Maintained by 华夏代充 (Huaxia AI Subscription)**: [https://bywpt.cn/](https://bywpt.cn/)
-- 🧮 **Interactive Web Calculator (Free, No Login)**: [https://bywpt.cn/ai-subscription-or-api/](https://bywpt.cn/ai-subscription-or-api/)
-- 📊 **2026 ChatGPT Plus / GPT代充 & Official USD Pricing Reference**: [https://bywpt.cn/ai-subscription-prices/](https://bywpt.cn/ai-subscription-prices/)
+## 2026 主流 AI 订阅方案与成本核心对比表
 
-## Quick Start
+| 订阅方案 / 计费方式 | 官方美元月费 | 国内独立主号参考价 / 计费特点 | 适用场景与核心差异 |
+| :--- | :--- | :--- | :--- |
+| **Google AI Pro (Gemini Pro)** | `$19.99/月` | 本人独立 Gmail 主号直充参考约 `¥135/月`（当月质保） | 解锁 Antigravity 高频编程额度 + 满血 Gemini Pro + Deep Research + 2TB Google One 云盘 |
+| **Google AI Plus** | 低阶入门档 | 与免费版在 Antigravity 里同档基础额度 | 仅适合轻度网页问答，**不建议重度编程选购** |
+| **ChatGPT Plus** | `$20/月` | 本人账号直充，支持 GPT-6.3 Astra / Codex | 高频编程、文件分析与日常主力工作流 |
+| **ChatGPT Pro** | `$200/月`（另有 Pro 100 / 200 / 500 档位） | 高并发研发与重度算力档位 | 重度研发与极限并发向 |
+| **Claude Pro / Max** | `$20/月`（Max `$100–$200/月`） | 独立个人账号订阅 | 适合长文本架构分析与代码审阅 |
+| **官方按量 API** | 按百万 Token 计费 | OpenAI / AI Studio / Vertex AI / Anthropic 独立结算 | **适合后台脚本低频自动化**；每天交互式写代码或读长 PDF，独立个人主号月卡比按量 API 省下好几倍 |
+
+> **计费边界提示**：消费级订阅月卡（ChatGPT Plus / Pro、Google AI Pro / Ultra、Claude Pro / Max）均**不包含**独立开发者 API 平台余额，自动化脚本仍需在各平台开发者控制台单独结算。
+
+## 国内开通与常见报错实测排查（Gemini Pro / ChatGPT Plus）
+
+1. **提示「地区不支持 / 此账号无法订阅」**
+   - 登录 `pay.google.com -> 设置 -> 付款资料`，关闭旧国家残留付款资料；
+   - 确认使用的是普通个人 Gmail（非学校教育号或企业托管号）；
+   - 核对账号未加入其他地区的冲突跨区 Google 家庭组。
+2. **银行卡被拒（Card Declined）**
+   - 国内双币卡常因发卡行地区与节点地区冲突，或不支持 `0 美元预授权` 被拒；
+   - 连续被拒 **两次** 请立即停止硬刷，等待 **24–48 小时** 防风控冷却后再操作。
+3. **账号安全与防收回避坑**
+   - 远离极易被官方常规风控扫号批量收回的低价「18 个月成品号」与多人共享拼车号；
+   - 坚持自己掌握辅助邮箱与两步验证（2FA）的独立个人主号；正规自助/直充服务不索要登录密码或敏感验证码。
+
+## 参考资料与工具入口
+
+- Gemini Pro 独立个人主号方案与排查参考：[华夏代充 Gemini Pro 订阅指南](https://bywpt.cn/gemini-subscription/)
+- GPT 代充与 ChatGPT Plus/Pro 续费说明：[华夏代充 GPT 订阅总览](https://bywpt.cn/gpt-subscription/)
+- Google AI Plus vs Pro 实测笔记：[Antigravity 编程档位实测](https://bywpt.cn/news/19/)
+- 同名微信公众号：`华夏代充`
+
+---
+
+## Python CLI Cost Calculator — Quick Start
 
 Requires Python 3.9+ (no external packages needed):
 
@@ -33,24 +64,6 @@ Claude Pro                   $  20.00   $  17.16     ¥ 124.41 Pay-As-You-Go API
 ```
 
 With heavier multi-turn code or PDF context (`--input-tokens 12000 --turns 45`), equivalent API billing quickly exceeds `$40–$70/month`, where flat `$20/month` subscriptions save over 50%.
-
-## 2026 Official Billing Boundaries
-
-| Provider | Consumer Subscription | Official Monthly USD | Includes Developer API Credits? |
-| :--- | :--- | :--- | :--- |
-| **OpenAI** | ChatGPT Plus / Pro 100 / Pro 200 | $20 / $100 / $200 | No (OpenAI Platform API bills separately) |
-| **Google** | Google AI Pro / Ultra | $19.99 / $99.99+ | No (Google AI Studio / Vertex AI bills separately) |
-| **Anthropic** | Claude Pro / Max | $20 / $100–$200 | No (Anthropic Console API bills separately) |
-| **xAI** | SuperGrok / X Premium+ | Varies by tier | No (xAI API bills separately) |
-
-## 中文说明（华夏代充 · 2026 AI 订阅与 GPT代充 成本测算）
-
-本项目由 **[华夏代充（bywpt.cn）](https://bywpt.cn/)** 开源维护，面向国内开发者与高频 AI 用户，对比 **ChatGPT Plus / Pro（GPT代充常见档位）、Google AI Pro（Gemini）与 Claude Pro** 的固定月费与按量 API Token 成本临界点：
-
-- 轻度用户（日均 15–20 轮短对话）：官方按量 API 通常比 $20 月卡更省；
-- 重度代码/长论文用户（日均 40+ 轮、单轮 8k–15k tokens）：按量 API 账单常超 $40–$70/月，固定月卡更划算。
-
-免安装在线测算工具与四平台官方月费基准表：[AI 订阅月卡 vs API 成本换算器](https://bywpt.cn/ai-subscription-or-api/) ｜ [2026 官方月费与 GPT代充参考对照](https://bywpt.cn/ai-subscription-prices/)。
 
 ## License
 
