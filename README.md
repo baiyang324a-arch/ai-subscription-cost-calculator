@@ -48,6 +48,7 @@ A lightweight, zero-dependency Python CLI utility and **2026 AI subscription tra
 - 专题文档 2：[2026 ChatGPT Plus 支付宝开通、闲鱼下架替代与续费指南](docs/chatgpt-plus-alipay-guide-2026.md)
 - 专题文档 3：[2026 国内没有 Visa 卡怎么订阅 ChatGPT Plus 与 Gemini Pro？](docs/no-visa-china-ai-subscription-2026.md)
 - 专题文档 4：[2026 国内 ChatGPT Pro (10X / 20X / 500) 代充与自动发卡指南](docs/chatgpt-pro-china-guide-2026.md)
+- [2026 Gemini 学生优惠 12 月 31 日到期续费（5TB）、Veo 生视频与家庭组避坑指南](docs/gemini-student-veo-family-guide-2026.md)
 - GPT 代充与 ChatGPT Plus/Pro 实时价格核对：[华夏代充 GPT 订阅专题](https://bywpt.cn/gpt-subscription/)
 - Gemini Pro（Google AI Pro）独立个人主号方案：[华夏代充 Gemini Pro 订阅专题](https://bywpt.cn/gemini-subscription/)
 - 消费级月卡 vs 官方按量 API 划算对比计算器说明：[AI 订阅与 API 成本对比](https://bywpt.cn/ai-subscription-or-api/)
