@@ -15,7 +15,7 @@ A lightweight, zero-dependency Python CLI utility and **2026 AI subscription tra
 | **[ChatGPT Plus（个人主号）](https://bywpt.cn/chatgpt-plus/)** | `$20.00/月` | **常规月付 `¥130/月`**（普通订单含手续费 `¥3.64`，合计 `¥133.64`），质保 30 天 | **24 小时自动发卡自助兑换**；GPT-Live-1.2 摄像头+屏幕共享、Codex 编程、OpenAI Skydive（圣诞免费体验窗口）与完整工作台 |
 | **[Gemini Pro (Google AI Pro 5TB)](https://bywpt.cn/gemini-subscription/)** | `$19.99/月` | **常规月付 `¥130/月`**（普通订单含手续费 `¥3.64`，合计 `¥133.64`），质保 30 天 | **24 小时自动发卡自助兑换**（无会员状态个人 Gmail）；Antigravity 编程额度 + Deep Research + Veo 视频 + **5TB Google One 云盘（原 2TB 官方扩容）** |
 | **Google AI Plus** | `$4.99/月` | 400 GB 云盘档；在 Antigravity 里仅与免费版同档基础额度 | 仅适合轻度网页问答，**重度编程与 Veo 视频不建议选购** |
-| **[ChatGPT Pro 10X / 20X](https://bywpt.cn/chatgpt-pro/) / Google AI Ultra** | `$200/月` 级 | Pro 10X 参考 `¥683.62` / Pro 20X 参考 `¥1243.88` / Ultra 5X（20TB）参考 `¥704.18`（以 [官网结算页](https://bywpt.cn/) 为准） | 大并发 Codex / 长上下文重度研发与高额 Veo 生视频（免主密码，30 天质保，大额支持QQ `1565442275` 免费售前核号） |
+| **[ChatGPT Pro 10X / 20X](https://bywpt.cn/chatgpt-pro/) / Google AI Ultra** | `$200/月` 级 | Pro 10X 参考 `¥683.62` / Pro 20X 参考 `¥1243.88` / Ultra 5X（20TB）参考 `¥704.18`（以 [官网结算页](https://bywpt.cn/) 为准） | 大并发 Codex / 长上下文重度研发与高额 Veo 生视频（免主密码，30 天质保，大额支持QQ `3093721088` 免费售前核号） |
 | **[Claude Pro / Max](https://bywpt.cn/claude-subscription/)** | `$20/月`（Max `$100–$200/月`） | Max 5X 参考 `¥1007.44` / Max 20X 参考 `¥2009.74`（以 [官网结算页](https://bywpt.cn/) 为准） | 长代码架构审阅、大型前端工程重构（圣诞至 2027-01-03 官方翻倍配额窗口） |
 | **[官方按量 API](https://bywpt.cn/ai-subscription-or-api/)** | 按百万 Token 计费 | OpenAI / Google AI Studio / Anthropic 控制台独立充值 | **适合后台低频自动化脚本**；高频写代码、实时共享屏幕与读长 PDF，包月个人主号省钱数倍 |
 
@@ -32,7 +32,7 @@ A lightweight, zero-dependency Python CLI utility and **2026 AI subscription tra
 
 - **预算 `¥130/月`（单主力）**：日常写作 / 汇报 / Codex / GPT-Live-1.2 实时屏幕共享选 **[ChatGPT Plus](https://bywpt.cn/chatgpt-plus/)**；Antigravity 写代码 / Deep Research / Veo 生视频 / **5TB 谷歌云盘**选 **[Gemini Pro](https://bywpt.cn/gemini-subscription/)**；
 - **预算 `¥260/月`（黄金双修）**：**ChatGPT Plus + Gemini Pro** 双独立主号并行，覆盖日常对话、Codex 研发、Antigravity 编程与 5TB 云存储；
-- **预算 `¥680+/月`（重度研发）**：直接上 **[ChatGPT Pro 10X / 20X](https://bywpt.cn/chatgpt-pro/)** 或 **Google AI Ultra 5X（20TB）** 高并发档位（大额下单前可加QQ **`1565442275`** 免费核号）。
+- **预算 `¥680+/月`（重度研发）**：直接上 **[ChatGPT Pro 10X / 20X](https://bywpt.cn/chatgpt-pro/)** 或 **Google AI Ultra 5X（20TB）** 高并发档位（大额下单前可加QQ **`3093721088`** 免费核号）。
 
 ---
 
@@ -65,7 +65,7 @@ A lightweight, zero-dependency Python CLI utility and **2026 AI subscription tra
 - 专题文档 4：[2026 国内 ChatGPT Pro (10X / 20X / 500) 代充与自动发卡指南](docs/chatgpt-pro-china-guide-2026.md)
 - 专题文档 5：[2026 Gemini 学生优惠 12 月 31 日到期续费（5TB）、Veo 生视频与家庭组避坑指南](docs/gemini-student-veo-family-guide-2026.md)
 - 专题文档 6：[2026 Bilingual Guide: pay.google.com Region-Lock Fix, Black Friday $99 (5TB) Recovery & ChatGPT Pro 10X vs Claude Max 5X](docs/gemini-region-lock-blackfriday-5tb-and-pro10x-vs-claude-max-2026.md)
-- 微信公众号搜一搜：**华夏代充** ｜ QQ **`1565442275`**
+- 微信公众号搜一搜：**华夏代充** ｜ QQ **`3093721088`**
 
 ---
 
